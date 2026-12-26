@@ -2,15 +2,17 @@
 
 Small beginner projects and experiments. Each script is independent.
 
-## Projects
-- Simple calculator
-- Rock-paper-scissors game
-- Password generator (basic random-character exercise; not a security-grade password manager)
-- Text summarizer (simple sentence selection, not AI summarization)
-- To-do list (in-memory; tasks are not saved after exit)
-- Daily water-intake tracker
-- Coin toss simulator
-- Tower of Hanoi HTML exercise
+## 📂 Projects
+
+| Project | File |
+|---|---|
+| Kalkulatorsederhana | `kalkulatorsederhana.py` |
+| Kertas Gunting Batu | `kertas-gunting-batu.py` |
+| Konsumsiairharian | `konsumsiairharian.py` |
+| Lemparkoin | `lemparkoin.py` |
+| Passwordgenerator | `passwordgenerator.py` |
+| Perangkumteks | `perangkumteks.py` |
+| To Dolist | `to-dolist.py` |
 
 ## Run
 Use `python3 filename.py` for Python scripts. Open `menara-hanoi.html` in a browser.
