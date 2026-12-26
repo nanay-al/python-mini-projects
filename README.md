@@ -24,6 +24,17 @@ Each project focuses on practicing basic Python concepts, logic, and problem-sol
 ## 📂 Projects
 
 <!-- PROJECTS:START -->
+
+| Project | Python File |
+|---|---|
+| Kalkulatorsederhana | `kalkulatorsederhana.py` |
+| Kertas Gunting Batu | `kertas-gunting-batu.py` |
+| Konsumsiairharian | `konsumsiairharian.py` |
+| Lemparkoin | `lemparkoin.py` |
+| Passwordgenerator | `passwordgenerator.py` |
+| Perangkumteks | `perangkumteks.py` |
+| To Dolist | `to-dolist.py` |
+
 <!-- PROJECTS:END -->
 
 ## 🛠️ Technologies
